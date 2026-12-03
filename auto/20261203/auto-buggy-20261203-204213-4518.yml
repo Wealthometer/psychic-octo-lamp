@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 20:42:16
+environment: production
+
+service:
+  name: oqzstdey
+  port: 3596
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 42
+  quality: buggy
