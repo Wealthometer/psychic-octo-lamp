@@ -1,0 +1,14 @@
+# Generated: 2026-12-03 03:47:03
+version: '1.16'
+environment: development
+
+service:
+  name: ihogsqab
+  port: 3417
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 16
+  retries: 3
+  quality: excellent
