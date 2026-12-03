@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 20:51:00
+environment: development
+
+service:
+  name: vglfpcjw
+  port: 3228
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 42
+  quality: buggy
