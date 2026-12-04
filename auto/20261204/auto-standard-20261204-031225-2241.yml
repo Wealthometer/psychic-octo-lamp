@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:12:25
+environment: production
+
+service:
+  name: byrvqhxf
+  port: 3920
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 33
+  quality: standard
