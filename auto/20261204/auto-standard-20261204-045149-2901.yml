@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:51:49
+environment: staging
+
+service:
+  name: ubkqyenw
+  port: 3607
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 15
+  quality: standard
