@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:31:26
+environment: development
+
+service:
+  name: yglfohui
+  port: 3486
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 42
+  quality: standard
