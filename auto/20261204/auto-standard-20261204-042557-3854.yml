@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:25:57
+environment: staging
+
+service:
+  name: besxipjt
+  port: 3551
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 45
+  quality: standard
