@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 03:17:24
+environment: development
+
+service:
+  name: sixkopmn
+  port: 3925
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 13
+  quality: buggy
