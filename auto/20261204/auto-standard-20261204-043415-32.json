@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T04:34:15",
+                     "branch":  "hotfix/fix-handler-5888",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  3174,
+                 "type":  "metric",
+                 "payload":  "tOdLTgeroVCDslRhpFMBYnyAbzuaZXUW",
+                 "priority":  4,
+                 "status":  "inactive"
+             }
+}
