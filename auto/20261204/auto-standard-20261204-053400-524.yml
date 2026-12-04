@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:34:00
+environment: staging
+
+service:
+  name: ajgixols
+  port: 3472
+  replicas: 3
+
+settings:
+  debug: true
+  timeout: 27
+  quality: standard
