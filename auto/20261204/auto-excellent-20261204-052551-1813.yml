@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:25:51
+environment: production
+
+service:
+  name: ivwrdyng
+  port: 3292
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 59
+  quality: excellent
