@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:36:55
+environment: development
+
+service:
+  name: jklwpveh
+  port: 3447
+  replicas: 4
+
+settings:
+  debug: false
+  timeout: 30
+  quality: standard
